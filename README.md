@@ -1,6 +1,6 @@
 ### Hi there 👋, I'm Lujain Owaymir
 
-I am an aspiring **Generative AI Engineer** based in Saudi Arabia. 
+I am an aspiring **AI Engineer** based in Saudi Arabia. 
 I'm currently dedicating my time to mastering **LLMs**, **LangChain**, and **RAG**.
 
 ---
